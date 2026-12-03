@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | Team Portal</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body data-role="admin" data-user-id="{{ user.id }}" data-user-name="{{ user.name }}">
+<header class="topbar"><strong>Team Portal</strong></header>
+<main class="admin-layout"><aside class="sidebar">
+<div class="side-title">ADMIN</div><button class="nav active" data-tab="employees">Employees</button>
+<button class="nav" data-tab="attendance">Attendance</button>
+<div class="side-title group-title">GROUPS <button id="new-group" class="plus" title="Create group">+</button></div>
+<div id="group-list" class="group-list"></div>
+</aside>
+<section class="main-panel">
+<div id="employees-panel" class="panel"><div class="panel-head"><div><h2>Employees</h2><p>Create and manage team member accounts.</p></div></div>
+<form id="employee-form" class="inline-form"><input id="emp-name" placeholder="Full name" required><input id="emp-username" placeholder="Username" required><input id="emp-pin" placeholder="Unique 5-digit PIN" inputmode="numeric" maxlength="5" pattern="[0-9]{5}" required><button class="primary">Add employee</button></form>
+<div id="employee-list" class="employee-list"></div></div>
+<div id="attendance-panel" class="panel hidden"><div class="panel-head"><div><h2>Attendance</h2><p>Monthly login and logout records.</p></div></div>
+<div class="toolbar"><input id="attendance-month" type="month"><button id="load-attendance" class="primary">View report</button><button id="download-attendance" class="light">Download CSV</button></div>
+<div id="attendance-table"></div></div>
+<div id="chat-panel" class="panel hidden"><div class="chat-head">
+    <div>
+        <h2 id="chat-title">Conversation</h2>
+        <p id="chat-subtitle">Group chat</p>
+    </div>
+</div>
+
+<div id="group-members-tools" class="group-members-tools hidden"></div>
+
+<div id="messages" class="messages"></div>
+<form id="message-form" class="composer"><input id="message-input" placeholder="Type a message..." autocomplete="off"><button class="primary">Send</button><label class="attach">📎<input id="file-input" type="file" hidden></label></form></div>
+</section></main>
+<div id="group-modal" class="modal hidden"><form id="group-form" class="modal-card"><button type="button" id="close-modal" class="modal-close">×</button><h2>Create group</h2><label>Group name</label><input id="group-name" required><label>Select members</label><div id="member-options" class="member-options"></div><button class="primary full">Create group</button></form></div>
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script><script src="{{ url_for('static', filename='chat.js') }}"></script></body></html>

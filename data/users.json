@@ -1,0 +1,9 @@
+[
+  {
+    "id": "admin",
+    "username": "admin",
+    "name": "Administrator",
+    "role": "admin",
+    "password": "scrypt:32768:8:1$etej2mjB5rFc2b69$95ec3fbed2d4a65266a711deba4816b519e90c37d302fd72157d6fb06057d8c48115bad4e3bab0af15928823608f6f158fbda2a0d0da2103fd23f3d21b925fd5"
+  }
+]

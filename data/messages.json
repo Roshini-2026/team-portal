@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bfa954ee45c6b5ef",
+    "room": "group:31037c029d10ea1f",
+    "user_id": "admin",
+    "sender": "Administrator",
+    "message": "hey hi guys",
+    "file": null,
+    "time": "2026-12-03T15:47:41+05:30"
+  },
+  {
+    "id": "e0a7021cb6cc9fea",
+    "room": "group:31037c029d10ea1f",
+    "user_id": "admin",
+    "sender": "Administrator",
+    "message": "",
+    "file": {
+      "id": "d290e643bd2139203c770a72",
+      "name": "accident_prediction_india.csv"
+    },
+    "time": "2026-12-03T15:48:16+05:30"
+  },
+  {
+    "id": "59b6afa5408cae0c",
+    "room": "group:31037c029d10ea1f",
+    "user_id": "admin",
+    "sender": "Administrator",
+    "message": "",
+    "file": {
+      "id": "54d09e6bbd6f0c978c9e8405",
+      "name": "22HP1A1221PPT.pptx"
+    },
+    "time": "2026-12-03T15:48:26+05:30"
+  },
+  {
+    "id": "6e98a0391417b65c",
+    "room": "group:31037c029d10ea1f",
+    "user_id": "admin",
+    "sender": "Administrator",
+    "message": "",
+    "file": {
+      "id": "bace0b0c0c0c29bf55182a91",
+      "name": "README.md"
+    },
+    "time": "2026-12-03T16:13:02+05:30"
+  }
+]

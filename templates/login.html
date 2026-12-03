@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team Portal Login</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body class="login-page"><main class="login-card"><h1>Team Portal</h1><p>Sign in to continue</p>
+{% if error %}<div class="alert">{{ error }}</div>{% endif %}
+<form method="post"><label>Username</label><input name="username" required autocomplete="username">
+<label>Password / PIN</label><input name="password" type="password" required autocomplete="current-password">
+<button class="primary full">Login</button></form></main></body></html>
